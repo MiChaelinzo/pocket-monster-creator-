@@ -21,11 +21,11 @@ This is a web application built using AWS PartyRock to create and customize your
 
 2. Install dependencies
 
-npm install
+``` npm install ```
 
 3. Deploy to AWS PartyRock
 
-./deploy.sh
+``` ./deploy.sh``` 
 Usage
 Open the deployed URL in your browser to start creating your pocket monsters.
 
